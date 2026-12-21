@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>дверкару — мебельный магазин</title>
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body data-page="home">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">дверкару</a>
+            <nav class="header-nav">
+                <a class="btn" href="catalog.html">каталог</a>
+                <form class="search-form" data-search-form>
+                    <input type="search" name="q" placeholder="поиск по каталогу" aria-label="Поиск по каталогу">
+                    <button type="submit">найти</button>
+                </form>
+                <span id="authSlot"><button class="btn" type="button" data-auth-open>вход/регистрация</button></span>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero container">
+            <div class="hero-card">
+                <div>
+                    <h1>Крутая мебель для вашего тепла и комфорта</h1>
+                    <p>Дверкару - это простой мебельный магазин для тех, кто ценит уют и порядок дома. Здесь можно подобрать диван для гостиной, кровать для спальни, стол для семейных ужинов и мелочи, которые делают комнату не просто бетонной коробкой, а источником вашего отдыха.</p>
+                    <a class="btn" href="catalog.html">перейти в каталог</a>
+                </div>
+                <img class="hero-image" src="images_mebel/%D0%94%D0%B8%D0%B2%D0%B0%D0%BD%20%D0%93%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Диван Гости">
+            </div>
+        </section>
+        <section class="container info-grid">
+            <div class="info-card">
+                <strong>удобный и легкий подбор</strong>
+                <span>Откройте каталог, выберите категорию и посмотрите все товары в спокойном темпе.</span>
+            </div>
+            <div class="info-card">
+                <strong>всё под рукой</strong>
+                <span>Сохраняйте понравившееся в избранное и собирайте корзину для будущей покупки.</span>
+            </div>
+            <div class="info-card">
+                <strong>больше возможностей</strong>
+                <span>Создайте или войдите в аккаунт для более удобного взаимодействия с магазином.</span>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <span>Дверкару - мебель для вашего дома мечты</span>
+        </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>аккаунт - дверкару</title>
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body data-page="account">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">дверкару</a>
+            <nav class="header-nav">
+                <a class="btn" href="catalog.html">каталог</a>
+                <form class="search-form" data-search-form>
+                    <input type="search" name="q" placeholder="поиск по каталогу" aria-label="Поиск по каталогу">
+                    <button type="submit">найти</button>
+                </form>
+                <span id="authSlot"><button class="btn" type="button" data-auth-open>вход/регистрация</button></span>
+            </nav>
+        </div>
+    </header>
+    <main class="container account-page">
+        <div id="accountRoot"></div>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <span>дверкару - мебель для вашего дома мечты</span>
+        </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
